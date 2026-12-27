@@ -100,3 +100,7 @@ Redactada en español a partir de ideas de estas skills:
 - [content-designer/ux-writing-skill](https://github.com/content-designer/ux-writing-skill), licencia MIT, Copyright (c) 2026 Christopher Greer
 - [alexconner-79/ill-communication](https://github.com/alexconner-79/ill-communication), licencia MIT, Copyright (c) 2026 alexconner-79
 - [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins), skill `ux-copy`, licencia Apache 2.0
+
+## Licencia
+
+MIT. Puede usarla, cambiarla y compartirla. Vea el archivo [LICENSE](LICENSE).
